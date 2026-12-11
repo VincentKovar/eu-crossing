@@ -1,5 +1,6 @@
 
 # Crossing — US → EU relocation organizer
+## Functional UI only
 
 Local-first web app that turns "country + pathway + household" into a dated, dependency-aware plan.
 No build step, no accounts. The planner works from any static server; verification needs the small Node server.
@@ -45,3 +46,4 @@ Durations, thresholds and validity periods are typical planning values, not lega
 
 <img width="800" alt="Screenshot 2026-12-11 at 10 01 38 AM" src="https://github.com/user-attachments/assets/b90d9351-38c5-4563-88b3-cdbb907b72e4" />
 
+<img width="800" height="1151" alt="Screenshot 2026-12-11 at 10 01 50 AM" src="https://github.com/user-attachments/assets/0a487d46-d829-419b-ae85-430905bac8d5" />
